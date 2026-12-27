@@ -30,7 +30,7 @@ const userSchema = new mongoose.Schema(
 
     resumeUploadsRemaining: {
       type: Number,
-      default: 0, // 0 means free tier, no uploads
+      default: 10, // 0 means free tier, no uploads
     },
   },
   { timestamps: true }

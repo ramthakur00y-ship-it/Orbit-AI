@@ -20,12 +20,13 @@ export const signupUser = async (req, res) => {
 
     // Create new user
     const user = await User.create({
-      name,
-      email,
-      password: hashedPassword,
-    });
-
-    res.status(201).json({
+  name,
+  email,
+  password: hashedPassword,
+  isPremium: false,
+  resumeUploadsRemaining: 10,
+});   
+   res.status(201).json({
       message: "Signup successful ✅",
       user: {
         id: user._id,
