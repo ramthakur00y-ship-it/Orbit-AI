@@ -83,6 +83,18 @@ export default function Layout() {
               <LogOut size={18} />
               Logout
             </button>
+
+           <div className="mt-6 border-t border-white/10 pt-4 text-center">
+  <p className="text-xs text-white/50 tracking-widest uppercase">
+    Crafted with Innovation
+  </p>
+  <p className="mt-1 text-sm font-bold bg-gradient-to-r from-indigo-300 to-cyan-300 bg-clip-text text-transparent">
+    Ram Lakhan
+  </p>
+  <p className="mt-1 text-[10px] text-white/30">
+    ORBIT AI SUITE © 2026
+  </p>
+</div>
           </div>
         </aside>
 
