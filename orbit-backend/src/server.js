@@ -102,14 +102,10 @@ app.use((err, req, res, next) => {
 
 // Server Configuration
 const PORT = parseInt(process.env.PORT) || 5000;
+// Start Server (Local + Render)
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`🚀 Orbit AI Backend running on port ${PORT}`);
+  console.log("🎉 Backend is ready!");
+});
 
-// Start Local Server
-if (process.env.NODE_ENV !== "production") {
-  app.listen(PORT, "0.0.0.0", () => {
-    console.log(`✅ Server running locally on port ${PORT}`);
-    console.log("🎉 Backend is ready!");
-  });
-}
-
-// Export for Vercel
 export default app;
